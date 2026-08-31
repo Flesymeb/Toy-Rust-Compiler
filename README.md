@@ -1,3 +1,5 @@
+
+
 # Toy-Rust-Compiler
 
 2025 年 同济大学编译原理课程设计，类 Rust 编译器
@@ -124,6 +126,7 @@ rust-like-compiler/
 ├── semantic_analyzer.py       # 语义分析器
 ├── symbol_table.py            # 符号表管理
 ├── ir_generator.py            # 中间代码生成器
+├── ir_writer.py               # 中间代码写入器
 ├── codegen2mips.py            # MIPS汇编代码生成器
 ├── compile_all_test_cases.bat # 批量测试脚本
 ├── grammar.txt                # 语法规则BNF定义
